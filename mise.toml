@@ -1,11 +1,11 @@
 [tools]
 go = "1.27.4"
-prek = "0.5.12"
+prek = "0.6.0"
 "github:golangci/golangci-lint" = "2.15.0"
 "github:goreleaser/goreleaser" = "2.20.3"
 "github:gotestyourself/gotestsum" = "1.13.0"
 # Exclude is version-exact so anything else still trips mise's trust policy.
-"npm:renovate" = { version = "45.6.4", trust_policy_excludes = [
+"npm:renovate" = { version = "45.11.2", trust_policy_excludes = [
   "@yarnpkg/libzip@3.2.2",
 ] }
 
