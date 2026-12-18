@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.3](https://github.com/neuralsec-io/upload-sarif/compare/v2.1.2...v2.1.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/spf13/afero to v1.16.1 ([#109](https://github.com/neuralsec-io/upload-sarif/issues/109)) ([9a507fe](https://github.com/neuralsec-io/upload-sarif/commit/9a507fe19519d5418979da4918e6a41160865076))
+
 ## [2.1.2](https://github.com/neuralsec-io/upload-sarif/compare/v2.1.1...v2.1.2) (2026-09-08)
 
 
